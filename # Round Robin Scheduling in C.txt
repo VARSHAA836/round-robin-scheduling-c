@@ -1,0 +1,78 @@
+# Round Robin Scheduling in C
+
+## 📌 Description
+
+This project implements the **Round Robin CPU Scheduling Algorithm** in C language, commonly used in Operating Systems.
+
+Round Robin scheduling assigns a fixed time slice (time quantum) to each process and cycles through them until all processes are completed.
+
+---
+
+## 🚀 Features
+
+* User input for number of processes
+* Dynamic burst time input
+* Time Quantum support
+* Calculates:
+
+  * Waiting Time
+  * Turnaround Time
+  * Average Waiting Time
+  * Average Turnaround Time
+
+---
+
+## 🛠️ How to Run
+
+### Step 1: Compile
+
+```bash
+gcc main.c -o roundrobin
+```
+
+### Step 2: Execute
+
+```bash
+./roundrobin
+```
+
+---
+
+## 📊 Example
+
+**Input:**
+
+```
+Processes: 3
+Burst Times: 5 8 6
+Time Quantum: 2
+```
+
+**Output:**
+
+```
+Process  Burst Time  Waiting Time  Turnaround Time
+P1       5           6             11
+P2       8           9             17
+P3       6           8             14
+```
+
+---
+
+## 📚 Concepts Used
+
+* CPU Scheduling
+* Time Sharing Systems
+* Circular Queue concept (implicitly used)
+
+---
+
+## 👩‍💻 Author
+
+Your Name
+
+---
+
+## ⭐ Notes
+
+This is a simple academic project for understanding OS scheduling algorithms.
